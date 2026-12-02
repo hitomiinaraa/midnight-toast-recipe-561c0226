@@ -1,3 +1,4 @@
+// Quiet mornings reward patient hands and steady attention.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry = `Midnight Peanut-Honey Toast
